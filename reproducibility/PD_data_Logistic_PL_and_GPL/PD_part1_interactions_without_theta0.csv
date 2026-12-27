@@ -1,0 +1,63 @@
+"method","ASV","modifier","z_group","theta"
+"SGPL","Collinsella:o.6","Energy",4,0.00138292704771461
+"SGPL","Collinsella:o.6","Fat",3,0.00530770852563166
+"SGPL","Collinsella:o.6","Fibre",2,0.00273965974410557
+"SGPL","Collinsella:o.6","Sugars",2,0.00341011044732756
+"SGPL","Collinsella:o.6","Calcium",4,0.00348022121167849
+"SGPL","Collinsella:o.6","Iron",4,0.000278855900454847
+"SGPL","Collinsella:o.6","Magn",4,0.00328452334188716
+"SGPL","Collinsella:o.6","Potas",4,0.00254540506315193
+"SGPL","Collinsella:o.6","Beta car",4,0.0020738602049137
+"SGPL","Collinsella:o.6","Vit A",4,0.000640689597153892
+"SGPL","Collinsella:o.6","Thiamin",4,0.000792074300994923
+"SGPL","Collinsella:o.6","Ribo",4,0.00614440120305398
+"SGPL","Collinsella:o.6","Folate",4,0.000757102587482321
+"SGPL","Collinsella:o.6","EF",3,0.00410132508857939
+"SGPL","Fusicatenibacter:o.23","Add Sugar",2,-0.000248982643309961
+"SGPL","Fusicatenibacter:o.23","EP",1,0.0296513932428699
+"SGPL","Fusicatenibacter:o.23","EC",2,-0.000876462098000941
+"SGPL","Fusicatenibacter:o.23","PC",1,0.0606427654152235
+"SGPL","Incertae Sedis:o.61","Energy",4,-0.00219497823297801
+"SGPL","Incertae Sedis:o.61","Moisture",4,-0.00327447396448813
+"SGPL","Incertae Sedis:o.61","Prot",1,-0.00171234555385474
+"SGPL","Incertae Sedis:o.61","Fat",3,-0.00454154871342065
+"SGPL","Incertae Sedis:o.61","Calcium",4,-0.000462815512315884
+"SGPL","Incertae Sedis:o.61","Iron",4,-0.00227599058680682
+"SGPL","Incertae Sedis:o.61","Magn",4,-0.00131778476364093
+"SGPL","Incertae Sedis:o.61","Potas",4,-0.0026124309494823
+"SGPL","Incertae Sedis:o.61","Sodium",4,-0.00262202548356161
+"SGPL","Incertae Sedis:o.61","Zinc",4,-0.00186373983134269
+"SGPL","Incertae Sedis:o.61","Beta car",4,0.0004931264681018
+"SGPL","Incertae Sedis:o.61","Thiamin",4,-0.00103027343171052
+"SGPL","Incertae Sedis:o.61","Folate",4,-0.00139510989836229
+"SGPL","Incertae Sedis:o.61","Vit C",4,-0.00178718163795108
+"SGPL","Incertae Sedis:o.61","EF",3,-0.0023942821807049
+"SGPL","Incertae Sedis:o.61","PC",1,-0.00011429487005415
+"SGPL","Monoglobus:o.86","Energy",4,-0.00024657406735906
+"SGPL","Monoglobus:o.86","Magn",4,-0.00145319532238027
+"SGPL","Monoglobus:o.86","Beta car",4,-0.021749633782479
+"SGPL","Monoglobus:o.86","Vit A",4,-0.0150023888507276
+"SGPL","Lachnospiraceae ND3007 group:o.88","Sugars",2,-0.000819435132115142
+"SGPL","Lachnospiraceae ND3007 group:o.88","Add Sugar",2,-0.00245507120036734
+"SGPL","Lachnospiraceae NK4A136 group:o.100","Energy",4,-0.000463171342754002
+"SGPL","Lachnospiraceae NK4A136 group:o.100","Prot",1,-0.000523853210358383
+"SGPL","Lachnospiraceae NK4A136 group:o.100","Fat",3,-0.000681994102474792
+"SGPL","Lachnospiraceae NK4A136 group:o.100","Calcium",4,-0.000310133348146857
+"SGPL","Lachnospiraceae NK4A136 group:o.100","Iron",4,-0.000302696660339959
+"SGPL","Lachnospiraceae NK4A136 group:o.100","Magn",4,-0.00078194885684908
+"SGPL","Lachnospiraceae NK4A136 group:o.100","Potas",4,-0.000199744416115076
+"SGPL","Lachnospiraceae NK4A136 group:o.100","Zinc",4,-0.000644618279262505
+"SGPL","Lachnospiraceae NK4A136 group:o.100","Beta car",4,-0.0001898227661848
+"SGPL","Lachnospiraceae NK4A136 group:o.100","Vit A",4,-6.77878818798836e-05
+"SGPL","Lachnospiraceae NK4A136 group:o.100","Thiamin",4,-0.000283198622558006
+"SGPL","Lachnospiraceae NK4A136 group:o.100","Ribo",4,-0.000524583979204943
+"SGPL","Lachnospiraceae NK4A136 group:o.100","EF",3,-6.67025198764521e-05
+"PL","Monoglobus:o.86","Fibre",2,-9.797570404593e-05
+"PL","Monoglobus:o.86","Beta car",4,-0.01143957101185
+"PL","Monoglobus:o.86","Vit A",4,-0.00589878372537103
+"PL","Bacteroides:o.122","Fibre",2,4.33505199726775e-06
+"PL","Bacteroides:o.122","Alcohol",4,-7.49466326990697e-05
+"PL","Bacteroides:o.122","Calcium",4,-1.87637364547062e-06
+"GPL","Fusicatenibacter:o.23","PC",1,0.0277187755452743
+"GPL","Monoglobus:o.86","Beta car",4,-0.0207320954601926
+"GPL","Monoglobus:o.86","Vit A",4,-0.0106000377932296
