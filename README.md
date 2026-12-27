@@ -4,7 +4,7 @@
 
 ## About this repository
 
-This repository accompanies the manuscript *Sparse-Group Pliable Lasso*. It contains the implementation of SGPL, the simulation and data analysis scripts, and the implementations of the competing methods used in the manuscript and its supplementary material. The sources of the data are given under [Data availability](#6-data-availability).
+This repository accompanies the manuscript *Sparse-Group Pliable Lasso*. It contains the implementation of SGPL, the simulation and data analysis scripts, and the implementations of the competing methods used in the manuscript and its supplementary material. The sources of the data are given under [Data availability](#7-data-availability).
 
 ---
 
@@ -75,6 +75,7 @@ SGPL-paper/
 │   ├── ACC_data_comparison/
 │   ├── PD_data_Logistic_PL_and_GPL/
 │   ├── Sample_size_Effect/
+│   ├── Simulation_comparison/
 │   ├── alpha-sensitivity/
 │   └── semisynthetic_alpha05/
 ├── DESCRIPTION
@@ -119,7 +120,22 @@ These implementations are provided to facilitate reproducibility of the comparis
 
 The [`reproducibility/`](reproducibility/) directory contains the computational materials associated with the simulation studies, sensitivity analyses and data applications presented in the manuscript and supplementary material.
 
-### 1. ACC data application
+### 1. Main simulation study
+
+Directory: [`reproducibility/Simulation_comparison/`](reproducibility/Simulation_comparison/)
+
+This directory contains the scripts comparing SGPL, PL and GPL on simulated data. Within each of the 50 replications, all methods use the same training and test sets and the same cross-validation folds.
+
+| File | Description |
+|---|---|
+| `SGPL_PL_GPL_comparison_n100_p12_K6_grouped_lowdim_cpp.R` | Low-dimensional setting, with 100 observations, 12 main predictors and six modifiers. |
+| `SGPL_PL_GPL_comparison_n75_p100_K6_grouped_cpp.R` | High-dimensional setting, with 75 observations, 100 main predictors and six modifiers. |
+| `svreg_fast.cpp` | Accelerated C++ implementations of PL and GPL used in the comparison. |
+| `svreg_fast_wrappers.R` | R interfaces to the C++ solvers. |
+
+The mixing parameter is set by `alpha` in the `cfg` list at the top of each script. Use `alpha = 0.80` for the main results and `alpha = 0.50` for the supplementary results.
+
+### 2. ACC data application
 
 Directory: [`reproducibility/ACC_data_comparison/`](reproducibility/ACC_data_comparison/)
 
@@ -147,11 +163,11 @@ drop_chr20 <- TRUE
 
 The script generates CSV files containing the cross-validation results for individual repetitions and the corresponding summary statistics.
 
-### 2. Parkinson's disease data application
+### 3. Parkinson's disease data application
 
 Directory: [`reproducibility/PD_data_Logistic_PL_and_GPL/`](reproducibility/PD_data_Logistic_PL_and_GPL/)
 
-This directory contains the logistic regression comparison and stability analysis for the Parkinson's disease (PD) microbiome dataset. The scripts download the data on first use (see [Data availability](#6-data-availability)).
+This directory contains the logistic regression comparison and stability analysis for the Parkinson's disease (PD) microbiome dataset. The scripts download the data on first use (see [Data availability](#7-data-availability)).
 
 | File | Description |
 |---|---|
@@ -166,7 +182,7 @@ This directory contains the logistic regression comparison and stability analysi
 | `PD_part2_nested_cv_without_theta0.csv` | Results from the nested cross-validation analysis. |
 | `PD_stability.csv` | Results of the stability analysis. |
 
-### 3. Sensitivity to the training sample size
+### 4. Sensitivity to the training sample size
 
 Directory: [`reproducibility/Sample_size_Effect/`](reproducibility/Sample_size_Effect/)
 
@@ -182,7 +198,7 @@ The script `SGPL_sample_size_p100_K6_grouped.R` considers:
 
 The analysis evaluates predictive accuracy, coefficient estimation and support recovery, and generates the summary statistics and figures associated with the sample size sensitivity analysis.
 
-### 4. Sensitivity to the mixing parameter
+### 5. Sensitivity to the mixing parameter
 
 Directory: [`reproducibility/alpha-sensitivity/`](reproducibility/alpha-sensitivity/)
 
@@ -201,7 +217,7 @@ $$
 
 The scripts generate replication-level results, summary statistics, paired comparisons against the reference value $\alpha=0.8$, and figures illustrating the trade-off between prediction, coefficient estimation and support recovery.
 
-### 5. Semi-synthetic simulation study
+### 6. Semi-synthetic simulation study
 
 Directory: [`reproducibility/semisynthetic_alpha05/`](reproducibility/semisynthetic_alpha05/)
 
@@ -214,7 +230,7 @@ The analysis uses a data-driven simulation setting to assess model performance u
 | `semisynthetic_alpha05.R` | Runs the semi-synthetic simulation study and the paired comparisons between methods. |
 | `svreg_fast.cpp` | Accelerated C++ implementations of PL and GPL used in the comparison. |
 
-### 6. Data availability
+### 7. Data availability
 
 **Parkinson's disease data.** The PD microbiome and nutrition data of Xu et al. (2023) are not stored in this repository. They are publicly available as `PD.rda` in the [NEMoE repository](https://github.com/SydneyBioX/NEMoE). The PD and semi-synthetic scripts download this file automatically the first time they are run, so an internet connection is needed for the first run.
 
