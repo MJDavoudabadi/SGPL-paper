@@ -4,7 +4,7 @@
 
 ## About this repository
 
-This repository accompanies the manuscript *Sparse-Group Pliable Lasso*. It contains the implementation of SGPL, the simulation and data analysis scripts, and the implementations of the competing methods used in the manuscript and its supplementary material. The sources of the data are given under [Data availability](#7-data-availability).
+This repository accompanies the manuscript *Sparse-Group Pliable Lasso*. It contains the implementation of SGPL, the simulation and data analysis scripts, and the implementations of the competing methods used in the manuscript and its supplementary material. The sources of the data are given under [Data availability](#8-data-availability).
 
 ---
 
@@ -74,6 +74,7 @@ SGPL-paper/
 ├── reproducibility/
 │   ├── ACC_data_comparison/
 │   ├── PD_data_Logistic_PL_and_GPL/
+│   ├── Runtime_evaluation/
 │   ├── Sample_size_Effect/
 │   ├── Simulation_comparison/
 │   ├── alpha-sensitivity/
@@ -167,7 +168,7 @@ The script generates CSV files containing the cross-validation results for indiv
 
 Directory: [`reproducibility/PD_data_Logistic_PL_and_GPL/`](reproducibility/PD_data_Logistic_PL_and_GPL/)
 
-This directory contains the logistic regression comparison and stability analysis for the Parkinson's disease (PD) microbiome dataset. The scripts download the data on first use (see [Data availability](#7-data-availability)).
+This directory contains the logistic regression comparison and stability analysis for the Parkinson's disease (PD) microbiome dataset. The scripts download the data on first use (see [Data availability](#8-data-availability)).
 
 | File | Description |
 |---|---|
@@ -230,7 +231,15 @@ The analysis uses a data-driven simulation setting to assess model performance u
 | `semisynthetic_alpha05.R` | Runs the semi-synthetic simulation study and the paired comparisons between methods. |
 | `svreg_fast.cpp` | Accelerated C++ implementations of PL and GPL used in the comparison. |
 
-### 7. Data availability
+### 7. Runtime evaluation
+
+Directory: [`reproducibility/Runtime_evaluation/`](reproducibility/Runtime_evaluation/)
+
+The script `SGPL_runtime_evaluation.R` compares the SGPL solver with blockwise updating (`cached = TRUE`) with the version that recomputes the residual and penalty from the full coefficient vector (`cached = FALSE`), as reported in Section G of the supplementary material. It varies the sample size, the number of predictors and the number of modifiers, with 50 datasets per configuration.
+
+Timings depend on the computer, so they will not match the reported values exactly. Run the script in a single R session on an otherwise idle computer.
+
+### 8. Data availability
 
 **Parkinson's disease data.** The PD microbiome and nutrition data of Xu et al. (2023) are not stored in this repository. They are publicly available as `PD.rda` in the [NEMoE repository](https://github.com/SydneyBioX/NEMoE). The PD and semi-synthetic scripts download this file automatically the first time they are run, so an internet connection is needed for the first run.
 
